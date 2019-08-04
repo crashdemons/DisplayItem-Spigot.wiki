@@ -1,3 +1,3 @@
 Welcome to the DisplayItem-Spigot wiki!
 
-This is currently under construction - check back soon.
+Please check the sidebar to the right for more information
