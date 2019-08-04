@@ -37,9 +37,9 @@ Note: disabling the modified chat event means that some plugins that display sec
 ## 5. DisplayItem posts replacements, but they are not formatted like the rest of my chat
 This is generally because you are using a third-party chat formatting plugin and that it applies with a higher priority (occurs later) than DisplayItem.
 
-What you can try is to set the chat priority [configuration](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Configuration) of DisplayItem (listenerpriority) and your formatting plugin so that DI is lower than the formatter, which will allow formatting to occur before DI intercepts the chat event. 
+What you can try is to set the chat priority [configuration](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Configuration) of DisplayItem (listenerpriority) and your formatting plugin so that the formatter is lower than DI, which will allow formatting to occur before DI intercepts the chat event. 
 
-However, sometimes (if your formatting plugin blocks the message to display it or combines multiple actions like filtering and formatting into one priority) this can cause issues (from the above sections) since it doesn't leave DI and other plugins any breathing room. In this case, you may want to follow the below steps instead to make DI mimic regular chat appearance:
+However, sometimes (if your formatting plugin blocks the message to display it or combines multiple actions like filtering and formatting into one priority) this can cause issues (from the above sections) since many plugins don't provide any breathing room between formatting and filtering. In this case, you may want to follow the below steps instead to make DI mimic regular chat appearance instead:
 * Set DisplayItem to a lower priority [configuration](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Configuration) than other chat plugins
 * Enable the overridechatformat [configuration](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Configuration) setting in the DI config file. 
 * Set the format [configuration](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Configuration) setting to how you want chat to look.
