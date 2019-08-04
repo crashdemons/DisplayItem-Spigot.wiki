@@ -3,7 +3,7 @@ The following settings are available for DisplayItem in the plugin's configuruat
 
 * **metareplacement** - set the text that is displayed at the item-replacement string, to allow posting it in chat - may not contain the replacement string itself. (default: [I])
 * **replacement** - set the text that is replaced with the held item - may not contain the meta replacement string
-* **itemformat** - how the item should appear in chat (using formatting codes and replacements)
+* **itemformat** - how the item should appear in chat (using formatting codes and replacements) (default: [i])
 * **itemtoolongformat** - how the item should appear when it has too many tags to safely display (see jsonlimit)
 * **usebooknameformat** - enable or disable book names showing in chat (shows Written Book if disabled) (default: true)
 * **booknameformat** - how the book name should appear (using formatting codes and replacements)
