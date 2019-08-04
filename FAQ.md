@@ -6,7 +6,7 @@ DisplayItem (DI) intercepts chat events from Bukkit and replaces them with a hov
 ## 1. Notes Before troubleshooting
 First, make sure you are typing the correct replacement and that DisplayItem is loaded (The command /direload should work for ops).  Ensure you also have [permission](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Permissions) to replace items in chat (_displayitem.replace_)
 
-When reading information below about priorities (LOWEST, LOW, NORMAL, HIGH, HIGHEST) that lower priorities get access to messages first and can cancel/modify them before other plugins - and higher plugins get access later and have the "final say" in modifications of the message IF they receive them uncancelled.
+When reading information below about priorities below (LOWEST, LOW, NORMAL, HIGH, HIGHEST), remember that lower priorities get access to messages first and can cancel/modify them before other plugins - and higher plugins get access later and have the "final say" in modifications of the message IF they receive them uncancelled.
 
 Now that that is out of the way, please refer to one of the below sections.
 
