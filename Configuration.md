@@ -12,7 +12,8 @@ The following settings are available for DisplayItem in the plugin's configuruat
 * **spamdetectionbuffer** - how many item-display records history to keep for detecting spam
 * **spamthreshold** - sets within how many miliseconds a post in the history is considered spam (Default: 2000)
 * **jsonlimit** - sets an upper limit on the amount of JSON characters for the item to have a hover component Default: 10000
-* **listenerpriority** - sets the priority at which DisplayItem captures chat messages (lower=before other plugins) Default:NORMAL.  Note: can only have values: LOWEST, LOW, NORMAL, HIGH, HIGHEST.
+* **listenerpriority** - sets the priority at which DisplayItem captures chat messages (lower=before other plugins) Default:NORMAL.
+ Note: can only have values: LOWEST, LOW, NORMAL, HIGH, HIGHEST.
 * **sendmodifiedchatevent** - whether or not to send a ReplacedChatEvent out of courtesy to other plugins. Default: true
 * **messages** - section of messages displayed by DisplayItem
 * * **cooldown**: - message displayed to a user when the item-replacement is detected as spam. (using formatting codes)
