@@ -1,0 +1,18 @@
+# DisplayItem Configuration
+The following settings are available for DisplayItem in the plugin's configuruation file (plugins/DisplayItem/config.yml). All settings are children of the main "displayitem" section and should be indented properly when using them.
+
+* metareplacement - set the text that is displayed at the item-replacement string, to allow posting it in chat - may not contain the replacement string itself. (default: [I])
+* replacement - set the text that is replaced with the held item - may not contain the meta replacement string
+* itemformat - how the item should appear in chat (using formatting codes and replacements)
+* itemtoolongformat - how the item should appear when it has too many tags to safely display (see jsonlimit)
+* usebooknameforma - enable or disable book names showing in chat (shows Written Book if disabled) (default: true)
+* booknameformat - how the book name should appear (using formatting codes and replacements)
+* overridechatformat - whether to force a particular chat message format or keep the bukkit-event-provided format (default: false)
+* format - how the chat message line should appear (using formatting codes and replacements)
+* spamdetectionbuffer - how many item-display records history to keep for detecting spam
+* spamthreshold - sets within how many miliseconds a post in the history is considered spam (Default: 2000)
+* jsonlimit - sets an upper limit on the amount of JSON characters for the item to have a hover component Default: 10000
+* listenerpriority - sets the priority at which DisplayItem captures chat messages (lower=before other plugins) Default:NORMAL.  Note: can only have values: LOWEST, LOW, NORMAL, HIGH, HIGHEST.
+* sendmodifiedchatevent - whether or not to send a ReplacedChatEvent out of courtesy to other plugins. Default: true
+* messages - section of messages displayed by DisplayItem
+* * cooldown: - message displayed to a user when the item-replacement is detected as spam. (using formatting codes)
