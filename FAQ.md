@@ -27,7 +27,7 @@ Note: disabling the modified chat event means that some plugins that display sec
 This is most likely because your chat filtering plugin has detected the original Bukkit chat post and the courtesy message from DisplayItem as spam from the same user.
 
 To resolve this, try one of these two things:
-* Follow the steps in Section 2 to lower DI's chat priority [configuration](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Configuration) and raise your filtering plugin's priority so DI is lower.  If this is done, the original (cancelled) event won't be seen by your filtering plugin - only the new one will be seen.
+* Follow the steps in Section 2 to lower DI's chat priority [configuration](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Configuration) and change the priority of DI and your filtering plugin so that DI has a lower priority.  If this is done, the original (cancelled) event won't be seen by your filtering plugin - only the new one will be seen.
 * Set sendmodifiedchatevent to false in the DI [config](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Configuration) file.  This disables the courtesy (secondary) chat event sent by DI
 
 
