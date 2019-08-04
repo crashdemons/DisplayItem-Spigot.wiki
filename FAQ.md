@@ -28,7 +28,7 @@ This is most likely because your chat filtering plugin has detected the original
 
 To resolve this, try one of these two things:
 * Follow the steps in Section 2 to lower DI's chat priority [configuration](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Configuration) and raise your filtering plugin's priority so DI is lower.  If this is done, the original (cancelled) event won't be seen by your filtering plugin - only the new one will be seen.
-* Set sendmodifiedchatevent to false in the DI [https://github.com/crashdemons/DisplayItem-Spigot/wiki/Configuration](config) file.  This disables the courtesy (secondary) chat event sent by DI
+* Set sendmodifiedchatevent to false in the DI ]config](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Configuration) file.  This disables the courtesy (secondary) chat event sent by DI
 
 
 Note: disabling the modified chat event will make chat formatting dependent on your chat priority settings - if you no longer see messages as formatted properly, follow the steps in the relevant section below.
