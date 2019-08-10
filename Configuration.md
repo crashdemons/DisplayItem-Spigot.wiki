@@ -20,4 +20,4 @@ The default configuration can be found [_**here**_](https://github.com/crashdemo
  Note: can only have values: LOWEST, LOW, NORMAL, HIGH, HIGHEST.
 * **sendmodifiedchatevent** - whether or not to send a ReplacedChatEvent out of courtesy to other plugins. Default: true
 * **messages** - section of messages displayed by DisplayItem
-* * **cooldown**: - message displayed to a user when the item-replacement is detected as spam. (using [formatting codes](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Formatting-replacements))
+* * **cooldown** - message displayed to a user when the item-replacement is detected as spam. (using [formatting codes](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Formatting-replacements))
