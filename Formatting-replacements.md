@@ -16,7 +16,7 @@ DisplayItem supports a set of replacement macros in different "format" configura
 ### Written Book name replacements (if enabled, in _booknameformat_):
 * **%booktitle%** - the title of the book given when signing it.
 * **%bookauthor%** - the author of the book
-* **%bookpages%** - the number of pages in the book, or blank if it has none. (v2.4+)
+* **%bookpages%** - the number of pages in the book, or blank if it has none - most user-made books have at least 1 page. (v2.4+)
 ### Chat format override replacements (if enabled, in _format_):
 * **%displayname%** - the displayname (formatted custom name) of the player sending the chat message
 * **%message%** - the message text (after other replacements)
