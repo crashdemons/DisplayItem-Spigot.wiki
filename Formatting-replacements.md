@@ -3,6 +3,7 @@ DisplayItem supports a set of replacement macros in different "format" configura
 
 ### Replacements available in all format settings:
 * All of the vanilla [formatting codes](https://minecraft.gamepedia.com/Formatting_codes) (using the & symbol instead of §).
+* Any placeholder provided by the [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) plugin and supporting plugins. For example: %essentials_nickname% if Essentials is enabled in PAPI. (v2.4+)
 ### In-chat item label replacements (in _itemformat_):
 * **%item%** - the name of the item being held by the player; determined in the following priority: displayname (custom anvil name), book name (if enabled), then item type name.
 * **%itemtype%** - the bukkit material name for the item.
