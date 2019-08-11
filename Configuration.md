@@ -5,7 +5,7 @@ Configuration can be reloaded without restarting the server by a user with the c
 
 The default configuration can be found [_**here**_](https://github.com/crashdemons/DisplayItem-Spigot/blob/master/src/main/resources/config.yml). Below is a description of each setting.
 
-* **metareplacement** - set the text that is displayed at the item-replacement string, to allow posting it in chat - may not contain the replacement string itself. (default: [I])
+* **metareplacement** - set the text that is displayed as the item-replacement string, to allow posting it in chat - may not contain the replacement string itself. (default: [I])
 * **replacement** - set the text that is replaced with the held item - may not contain the meta replacement string
 * **itemformat** - how the item should appear in chat (using [formatting codes and replacements](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Formatting-replacements)) (default: [i])
 * **itemtoolongformat** - how the item should appear when it has too many tags to safely display (see jsonlimit)
