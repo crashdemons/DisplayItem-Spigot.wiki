@@ -19,5 +19,7 @@ The default configuration can be found [_**here**_](https://github.com/crashdemo
 * **listenerpriority** - sets the priority at which DisplayItem captures chat messages (lower=before other plugins) Default:NORMAL.
  Note: can only have values: LOWEST, LOW, NORMAL, HIGH, HIGHEST.
 * **sendmodifiedchatevent** - whether or not to send a ReplacedChatEvent out of courtesy to other plugins. Default: true
-* **messages** - section of messages displayed by DisplayItem
-* * **cooldown** - message displayed to a user when the item-replacement is detected as spam. (using [formatting codes](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Formatting-replacements))
+* **messages:** - section of messages displayed by DisplayItem
+* * **cooldown** - message displayed to a user when the item-replacement is detected as spam. (using [formatting codes](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Formatting-replacements) [and replacements v2.4+])
+* **integrations:** - section of settings that allow DisplayItem to integrate with other plugins, if supported.
+* * **placeholderapi** - controls whether DisplayItem allows PlaceholderAPI expansions in format strings. (default: true, v2.4+)
