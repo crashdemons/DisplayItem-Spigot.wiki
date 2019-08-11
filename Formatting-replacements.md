@@ -6,10 +6,13 @@ DisplayItem supports a set of replacement macros in different "format" configura
 * Any placeholder provided by the [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) plugin and supporting plugins. For example: %essentials_nickname% if Essentials is enabled in PAPI. (v2.4+)
 ### In-chat item label replacements (in _itemformat_):
 * **%item%** - the name of the item being held by the player; determined in the following priority: displayname (custom anvil name), book name (if enabled), then item type name.
-* **%itemtype%** - the bukkit material name for the item.
-* **%amount%** - the amount of the item in the stack
+* **%itemtype%** - the bukkit material name for the item held.
+* **%amount%** - the amount of the item held in the stack
 * **%itemdisplayname%** - the "display name" of the item, or blank if it doesn't have one. (v2.4+)
 * **%itemlocalizedname%** - the "localized name" of the item, or blank if it doesn't have one. (v2.4+)
+* **%amountE%** - the amount of the item held in the stack when 2 or more, blank otherwise (v2.4+)
+* **%amountX%** - the amount of the item held in the stack when 2 or more followed by 'x' (like x32), blank otherwise (v2.4+)
+* **%Xamount%** - the amount of the item held in the stack when 2 or more prefixed by 'x' (like 32x), blank otherwise (v2.4+)
 ### Written Book name replacements (if enabled, in _booknameformat_):
 * **%booktitle%** - the title of the book given when signing it.
 * **%bookauthor%** - the author of the book
@@ -28,6 +31,9 @@ If no item is being held, the item name should always default to "Air" with an a
 
 In versions 2.4+, any macro replacements can be used in any format configuration string with unavailable ones appearing blank. However, it is not recommended to use them outside of their designated format unless you must.
 
-In versions 2.4+, adding "NF" to the end of any macro will strip formatting and colors that its replacement value contains.
+In versions 2.4+, adding `PL` to the end of any macro will add one space to the left of the replacement if it is not blank, and adding `PR` to the end of any macro will add one space to the right of the replacement if it is not blank.  For example: `%amountXPR%%item%` can produce `32x Stick` or `Stick` (for 1), `%item%%XamountPL%` can produce `Stick x32` or `Stick` (for 1).
+
+
+In versions 2.4+, adding `NF` to the end of any macro will strip formatting and colors that its replacement value contains. Note: this formatting suffix **must** appear last _after_ any other suffixes.
 
 
