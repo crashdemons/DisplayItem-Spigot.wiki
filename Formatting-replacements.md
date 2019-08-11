@@ -36,4 +36,6 @@ In versions 2.4+, adding `PL` to the end of any macro will add one space to the 
 
 In versions 2.4+, adding `NF` to the end of any macro will strip formatting and colors that its replacement value contains. Note: this formatting suffix **must** appear last _after_ any other suffixes.
 
+Replacement macro suffixes will **not** apply to PlacerholderAPI replacements.
+
 
