@@ -11,8 +11,8 @@ DisplayItem supports a set of replacement macros in different "format" configura
 * **%itemdisplayname%** - the "display name" of the item, or blank if it doesn't have one. (v2.4+)
 * **%itemlocalizedname%** - the "localized name" of the item, or blank if it doesn't have one. (v2.4+)
 * **%amountE%** - the amount of the item held in the stack when 2 or more, blank otherwise (v2.4+)
-* **%amountX%** - the amount of the item held in the stack when 2 or more followed by 'x' (like x32), blank otherwise (v2.4+)
-* **%Xamount%** - the amount of the item held in the stack when 2 or more prefixed by 'x' (like 32x), blank otherwise (v2.4+)
+* **%amountX%** - the amount of the item held in the stack when 2 or more followed by 'x' (like 32x), blank otherwise (v2.4+)
+* **%Xamount%** - the amount of the item held in the stack when 2 or more prefixed by 'x' (like x32), blank otherwise (v2.4+)
 ### Written Book name replacements (if enabled, in _booknameformat_):
 * **%booktitle%** - the title of the book given when signing it.
 * **%bookauthor%** - the author of the book
