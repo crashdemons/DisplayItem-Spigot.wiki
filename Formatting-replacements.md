@@ -14,7 +14,9 @@ DisplayItem supports a set of replacement macros in different "format" configura
 * **%amountX%** - the amount of the item held in the stack when 2 or more followed by 'x' (like 32x), blank otherwise (v2.4+)
 * **%Xamount%** - the amount of the item held in the stack when 2 or more prefixed by 'x' (like x32), blank otherwise (v2.4+)
 ### Written Book name replacements (if enabled, in _booknameformat_):
-* **%booktitle%** - the title of the book given when signing it.
+* **%booktitle%** - the title of the book given when signing it. (blank when missing)
+* **%booktitleT%** - the title of the book given when signing it, displays the item typename when missing or blank. (v2.4.1+)
+* **%booktitleU%** - the title of the book given when signing it, displays 'Untitled' when missing or blank. (v2.4.1+)
 * **%bookauthor%** - the author of the book
 * **%bookpages%** - the number of pages in the book, or blank if it has none - most player-made books have at least 1 page. (v2.4+)
 ### Chat format override replacements (if enabled, in _format_):
