@@ -1,7 +1,7 @@
 # DisplayItem Configuration
 The following settings are available for DisplayItem in the plugin's configuruation file (plugins/DisplayItem/config.yml). All settings are children of the main "displayitem" section and should be indented properly when using them.
 
-Configuration can be reloaded without restarting the server by a user with the correct [permission](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Permissionshttps://github.com/crashdemons/DisplayItem-Spigot/wiki/Permissions) by using the `/direload` command.
+Configuration can be reloaded without restarting the server by a user with the correct [permission](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Permissions) by using the `/direload` command.
 
 The default configuration can be found [_**here**_](https://github.com/crashdemons/DisplayItem-Spigot/blob/master/src/main/resources/config.yml). Below is a description of each setting.
 
