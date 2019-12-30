@@ -26,7 +26,10 @@ DisplayItem supports a set of replacement macros in different "format" configura
 ### Cooldown message replacements (if enabled, in _messages.cooldown_):
 * **%cooldownms%** - the number of miliseconds used for the spam-detection threshold. (v2.4+)
 * **%cooldown%** - the number of seconds used for the spam-detection threshold, rounded to the nearest 100th. (v2.4+)
-
+* **%cooldownS%** - the number of seconds used for the spam-detection threshold, rounded up to the next whole second (v2.5+)
+* **%cooldownremainderms%** - the number of miliseconds remaining of the spam-detection threshold since the last match. (v2.5+)
+* **%cooldownremainder%** - the number of econds remaining of the spam-detection threshold since the last match, rounded to the nearest 100th. (v2.5+)
+* **%cooldownremainderS%** - the number of econds remaining of the spam-detection threshold since the last match, rounded up to the next whole second. (v2.5+)
 
 ## Notes:
 If no item is being held, the item name should always default to "Air" with an amount of 1.
