@@ -15,6 +15,7 @@ The default configuration can be found [_**here**_](https://github.com/crashdemo
 * **format** - how the chat message line should appear (using [formatting codes and replacements](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Formatting-replacements))
 * **spamdetectionbuffer** - how many item-display records history to keep for detecting spam
 * **spamthreshold** - sets within how many miliseconds a post in the history is considered spam (Default: 2000)
+* **spamdetectionsresetcooldown** - sets whether the detection cooldown (threshold) resets to full when they trigger the spam detection. v2.5+ (default: false; in lower versions the behavior is always 'true').
 * **jsonlimit** - sets an upper limit on the amount of JSON characters for the item to have a hover component Default: 10000
 * **listenerpriority** - sets the priority at which DisplayItem captures chat messages (lower=before other plugins) Default:NORMAL.
  Note: can only have values: LOWEST, LOW, NORMAL, HIGH, HIGHEST.
