@@ -3,6 +3,8 @@ The following settings are available for DisplayItem in the plugin's configuruat
 
 Configuration can be reloaded without restarting the server by a user with the correct [permission](https://github.com/crashdemons/DisplayItem-Spigot/wiki/Permissions) by using the `/direload` command.
 
+Newer snapshots of the plugin have an experimental and interactive `/dicalibrate` command which may help you choose event and priority options that work best with your existing plugins.
+
 The default configuration can be found [_**here**_](https://github.com/crashdemons/DisplayItem-Spigot/blob/master/src/main/resources/config.yml). Below is a description of each setting.
 
 * **metareplacement** - set the text that shows in chat as the 'replacement' string itself (as below), to allow posting it in chat - may not contain the replacement string itself. (default: [I]) (eg: [I] will display [i])
