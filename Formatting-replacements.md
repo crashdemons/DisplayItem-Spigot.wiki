@@ -30,6 +30,9 @@ DisplayItem supports a set of replacement macros in different "format" configura
 * **%cooldownremainderms%** - the number of miliseconds remaining of the spam-detection threshold since the last match. (v2.5+)
 * **%cooldownremainder%** - the number of seconds remaining of the spam-detection threshold since the last match, rounded to the nearest 100th. (v2.5+)
 * **%cooldownremainderS%** - the number of seconds remaining of the spam-detection threshold since the last match, rounded up to the next whole second. (v2.5+)
+* **%repaircost%** - The repair cost (anvil level cost) of the item, or 0 if there is no cost. (v2.7+)
+* **%repaircostE%** - The repair cost (anvil level cost) of the item - blank if there is no defined cost (0 can be defined). (v2.7+)
+* **%Rrepaircost%** - The repair cost (anvil level cost) of the item prefixed with "RC:" - entirely blank if there is no defined cost. (v2.7+)
 
 ## Notes:
 If no item is being held, the item name should always default to "Air" with an amount of 1.
