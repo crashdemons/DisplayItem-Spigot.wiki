@@ -13,6 +13,9 @@ DisplayItem supports a set of replacement macros in different "format" configura
 * **%amountE%** - the amount of the item held in the stack when 2 or more, blank otherwise (v2.4+)
 * **%amountX%** - the amount of the item held in the stack when 2 or more followed by 'x' (like 32x), blank otherwise (v2.4+)
 * **%Xamount%** - the amount of the item held in the stack when 2 or more prefixed by 'x' (like x32), blank otherwise (v2.4+)
+* **%repaircost%** - The repair cost (anvil level cost) of the item, or 0 if there is no cost. (v2.7+)
+* **%repaircostE%** - The repair cost (anvil level cost) of the item - blank if there is no defined cost (0 can be defined). (v2.7+)
+* **%Rrepaircost%** - The repair cost (anvil level cost) of the item prefixed with "RC:" - entirely blank if there is no defined cost. (v2.7+)
 ### Written Book name replacements (if enabled, in _booknameformat_):
 * **%booktitle%** - the title of the book given when signing it. (blank when missing)
 * **%booktitleT%** - the title of the book given when signing it, displays the item typename when missing or blank. (v2.4.1+)
@@ -30,9 +33,6 @@ DisplayItem supports a set of replacement macros in different "format" configura
 * **%cooldownremainderms%** - the number of miliseconds remaining of the spam-detection threshold since the last match. (v2.5+)
 * **%cooldownremainder%** - the number of seconds remaining of the spam-detection threshold since the last match, rounded to the nearest 100th. (v2.5+)
 * **%cooldownremainderS%** - the number of seconds remaining of the spam-detection threshold since the last match, rounded up to the next whole second. (v2.5+)
-* **%repaircost%** - The repair cost (anvil level cost) of the item, or 0 if there is no cost. (v2.7+)
-* **%repaircostE%** - The repair cost (anvil level cost) of the item - blank if there is no defined cost (0 can be defined). (v2.7+)
-* **%Rrepaircost%** - The repair cost (anvil level cost) of the item prefixed with "RC:" - entirely blank if there is no defined cost. (v2.7+)
 
 ## Notes:
 If no item is being held, the item name should always default to "Air" with an amount of 1.
