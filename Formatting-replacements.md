@@ -21,7 +21,8 @@ DisplayItem supports a set of replacement macros in different "format" configura
 * **%booktitleT%** - the title of the book given when signing it, displays the item typename when missing or blank. (v2.4.1+)
 * **%booktitleU%** - the title of the book given when signing it, displays 'Untitled' when missing or blank. (v2.4.1+)
 * **%bookauthor%** - the author of the book
-* **%bookpages%** - the number of pages in the book, or blank if it has none - most player-made books have at least 1 page. (v2.4+)
+* **%bookpages%** - the number of pages in the book, or blank if it has none - books generally have at least 1 page if they have been edited. (v2.4+)
+* **%bookpagesX%** - the number of pages in the book suffixed with `P`, or blank if it has none - books generallyhave at least 1 page if they have been edited (v2.9.5+)
 ### Chat format override replacements (if enabled, in _format_):
 * **%displayname%** - the displayname (formatted custom name) of the player sending the chat message
 * **%message%** - the message text (after other replacements)
